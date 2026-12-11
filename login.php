@@ -82,7 +82,7 @@ function createUser(): void {
     if ($_POST["password"] != $_POST["password_r"]) {
         $result = "Passwords don't match";
     }
-    //No error has occured
+    //No error has occurred
     if ($result == null) {
         changeUserName(sanitizeString($_POST["username"]));
         $auth->admin()->changePasswordForUserById(1, $_POST['password']);
